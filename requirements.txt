@@ -1,0 +1,15 @@
+# PacketKhabri – Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# ── Core packet capture ───────────────────────────────────────────────────────
+scapy>=2.5.0               # Packet sniffing and crafting
+
+# ── UI ────────────────────────────────────────────────────────────────────────
+PyQt5>=5.15.0              # Desktop GUI framework
+
+# ── Standard library extras (usually bundled) ─────────────────────────────────
+# threading, queue, collections, logging — no install needed
+
+# ── Optional: for richer output / future features ────────────────────────────
+# pyshark>=0.6            # Alternative packet capture (wraps tshark)
+# psutil>=5.9             # System / network info
